@@ -4,7 +4,7 @@ A fully responsive fashion e-commerce frontend built using **Next.js** and **Rea
 
 ## Live Demo
 
-➡️ [View the site on Netlify]()
+➡️ [View the site on Render](https://appscrip-shailesh2.onrender.com)
 
 ---
 
